@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora & Fauna Indonesia</title>
+    
+    <!-- Memuat font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Menghubungkan file CSS kustom -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- HEADER / NAVIGASI -->
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">
+                Zamrud Khatulistiwa
+            </div>
+            <ul id="nav-menu">
+                <li><a href="#home" class="nav-link" data-page="home">Beranda</a></li>
+                <li><a href="#flora" class="nav-link" data-page="flora">Flora</a></li>
+                <li><a href="#fauna" class="nav-link" data-page="fauna">Fauna</a></li>
+                <li><a href="#parks" class="nav-link" data-page="parks">Taman Nasional</a></li>
+                <li><a href="#conservation" class="nav-link" data-page="conservation">Konservasi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="container">
+
+        <!-- Halaman 1: Beranda (Home) -->
+        <section id="home" class="page-content active">
+            <h1>Selamat Datang di Jantung Biodiversitas</h1>
+            <p class="subtitle">
+                Indonesia adalah rumah bagi keanekaragaman hayati terkaya di dunia. Terletak di persilangan dua benua dan dua samudra,
+                negara kepulauan ini menjadi habitat bagi ribuan spesies flora dan fauna menakjubkan yang tidak ditemukan di tempat lain di Bumi.
+            </p>
+            
+            <div class="hero-image">
+                <img src="hutan tropis.jpg" 
+                     alt="Hutan Tropis Indonesia" 
+                     onerror="this.src='https://placehold.co/1200x500/5DBB63/FFFFFF?text=Gagal+Memuat+Gambar'">
+            </div>
+            
+            <div class="stats-grid">
+                <div>
+                    <h3>17.000+</h3>
+                    <p>Pulau-pulau yang membentuk Nusantara</p>
+                </div>
+                <div>
+                    <h3>10%</h3>
+                    <p>Spesies tanaman berbunga di dunia</p>
+                </div>
+                <div>
+                    <h3>12%</h3>
+                    <p>Spesies mamalia di dunia ada di sini</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 2: Flora -->
+        <section id="flora" class="page-content">
+            <h1>Keajaiban Flora Indonesia</h1>
+            <p class="subtitle">
+                Dari bunga terbesar di dunia hingga anggrek terlangka, hutan Indonesia adalah surga botani.
+            </p>
+
+            <div class="card-grid-2">
+                <!-- Card 1: Rafflesia -->
+                <div class="card">
+                    <img src="rafflesia.jpg" 
+                         alt="Bunga Rafflesia Arnoldii" 
+                         onerror="this.src='https://placehold.co/600x400/D9534F/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div class="card-content">
+                        <h2>Rafflesia Arnoldii</h2>
+                        <p>
+                            Dikenal sebagai bunga bangkai, ini adalah bunga individu terbesar di dunia. Tumbuhan parasit ini
+                            tumbuh di hutan hujan Sumatera dan Kalimantan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Anggrek Bulan -->
+                <div class="card">
+                    <img src="Angrek-Bulan.jpg" 
+                         alt="Bunga Anggrek Bulan" 
+                         onerror="this.src='https://placehold.co/600x400/E8E8E8/333333?text=Gagal+Memuat+Gambar'">
+                    <div class="card-content">
+                        <h2>Anggrek Bulan (Phalaenopsis amabilis)</h2>
+                        <p>
+                            Salah satu dari tiga bunga nasional Indonesia, dijuluki "Bunga Pesona". Anggrek epifit ini
+                            dikenal karena keindahan dan ketahanannya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 3: Fauna -->
+        <section id="fauna" class="page-content">
+            <h1>Satwa Liar Indonesia</h1>
+            <p class="subtitle">
+                Dipisahkan oleh Garis Wallace, fauna Indonesia terbagi menjadi tiga zona: Asiatis di barat, Australis di timur,
+                dan zona Peralihan yang unik di tengah.
+            </p>
+
+            <div class="card-grid-3">
+                <!-- Tipe Asiatis -->
+                <div class="card zone-asiatis">
+                    <img src="orangutan.jpg" 
+                         alt="Orangutan" 
+                         onerror="this.src='https://placehold.co/400x300/F0AD4E/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div class="card-content">
+                        <h2>Tipe Asiatis (Barat)</h2>
+                        <p>
+                            Wilayah ini (Sumatera, Jawa, Kalimantan) adalah rumah bagi mamalia besar
+                            seperti Harimau Sumatera, Gajah, Badak, dan Orangutan.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Tipe Peralihan -->
+                <div class="card zone-peralihan">
+                    <img src="komodo.jpg" 
+                         alt="Komodo" 
+                         onerror="this.src='https://placehold.co/400x300/5BC0DE/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div class="card-content">
+                        <h2>Tipe Peralihan (Tengah)</h2>
+                        <p>
+                            Di wilayah Wallacea (Sulawesi, Nusa Tenggara), terdapat satwa-satwa unik seperti
+                            Komodo, Anoa, dan Babirusa.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tipe Australis -->
+                <div class="card zone-australis">
+                    <img src="cendrawasih.jpg" 
+                         alt="Cendrawasih" 
+                         onerror="this.src='https://placehold.co/400x300/D9534F/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div class="card-content">
+                        <h2>Tipe Australis (Timur)</h2>
+                        <p>
+                            Wilayah Papua adalah rumah bagi mamalia berkantung
+                            seperti Kangguru Pohon dan burung-burung eksotis seperti Cendrawasih.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 4: Taman Nasional -->
+        <section id="parks" class="page-content">
+            <h1>Benteng Terakhir: Taman Nasional</h1>
+            <p class="subtitle">
+                Indonesia memiliki lebih dari 50 taman nasional yang didedikasikan untuk melindungi ekosistem vital.
+            </p>
+            
+            <ul class="park-list">
+                <li>
+                    <img src="nasional komodo.jpg" 
+                         alt="Taman Nasional Komodo" 
+                         onerror="this.src='https://placehold.co/400x300/5BC0DE/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div>
+                      <h2>Taman Nasional Komodo</h2>
+        <p>
+        Taman Nasional Komodo terletak di daerah administrasi Provinsi Nusa Tenggara Timur. Taman nasional ini terdiri atas tiga pulau besar Pulau Komodo, Pulau Rinca, dan Pulau Padar serta beberapa pulau kecil lainnya. Wilayah darat taman nasional ini 603 km² dan wilayah total adalah 1817 km².
+        
+        <details>
+            <summary>...Baca Selengkapnya</summary>
+            
+            <p>
+                Pada tahun 1980, taman nasional ini didirikan untuk melindungi komodo dan habitatnya. Di taman nasional ini terdapat 277 spesies hewan yang merupakan perpaduan hewan yang berasal dari Asia dan Australia, yang terdiri dari 32 spesies mamalia, 128 spesies burung, dan 37 spesies reptilia. Bersama dengan komodo, setidaknya 25 spesies hewan darat dan burung termasuk hewan yang dilindungi, karena jumlahnya yang terbatas atau terbatasnya penyebaran mereka.
+            </p>
+            <p>
+                Selain itu, di kawasan ini terdapat pula terumbu karang. Setidaknya terdapat 253 spesies karang pembentuk terumbu yang ditemukan di sana, dengan sekitar 1.000 spesies ikan. Keindahan terumbu ini menarik minat wisatawan asing untuk berenang atau menyelam di perairan ini.
+                Pulau-pulau ini aslinya adalah pulau vulkanis. Jumlah penduduk di wilayah ini kurang lebih adalah 4.000 jiwa. Pada tahun 1991 taman nasional ini diterima sebagai Situs Warisan Dunia UNESCO.
+            </p>
+        </details>
+        </p>
+                    </div>
+                </li>
+                <li>
+                    <img src="ujung kulon.jpg" 
+                         alt="Taman Nasional Ujung Kulon" 
+                         onerror="this.src='https://placehold.co/400x300/F0AD4E/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div>
+                        <h2>Taman Nasional Ujung Kulon</h2>
+        <p>
+        Taman Nasional Ujung Kulon terletak di Semenanjung Ujung Kulon, bagian paling barat di Pulau Jawa, Indonesia. Kawasan taman nasional ini pada mulanya meliputi wilayah Krakatau dan beberapa pulau kecil di sekitarnya seperti Pulau Handeuleum dan Pulau Peucang dan Pulau Panaitan. Kawasan taman nasional ini mempunyai luas sekitar 122.956 Ha; (443 km² di antaranya adalah laut), yang dimulai dari tanah genting Semenanjung Ujung Kulon sampai dengan Samudra Hindia.
+        
+        <details>
+            <summary>...Baca Selengkapnya</summary>       
+            <p>
+                Ujung Kulon merupakan taman nasional tertua di Indonesia yang sudah diresmikan sebagai salah satu Warisan Dunia yang dilindungi oleh UNESCO pada tahun 1991. Ujung Kulon merupakan salah satu taman nasional tertua di Indonesia yang telah diresmikan sebagai situs Warisan Dunia yang dilindungi oleh UNESCO pada tahun 1991, karena wilayahnya mencakupi hutan lindung yang sangat luas. Sampai saat ini kurang lebih 50 sampai dengan 60 badak hidup di habitat ini.
+            </p>
+            <p>
+                Pada awalnya Ujung Kulon adalah daerah pertanian pada beberapa masa sampai akhirnya hancur lebur dan habis seluruh penduduknya akibat Letusan Gunung Krakatau pada tanggal 27 Agustus 1883 yang akhirnya mengubahnya kawasan ini kembali menjadi hutan.
+            </p>
+        </details>
+        </p>
+                    </div>
+                </li>
+                <li>
+                    <img src="lorentzpapua.jpg" 
+                         alt="Taman Nasional Lorentz" 
+                         onerror="this.src='https://placehold.co/400x300/428BCA/FFFFFF?text=Gagal+Memuat+Gambar'">
+                    <div>
+                        <h2>Taman Nasional Lorentz</h2>
+         <p>
+        Taman Nasional Lorentz adalah sebuah taman nasional yang terletak di antara 3 provinsi di Pulau Papua, Indonesia yakni Papua Pegunungan, Papua Tengah dan Papua Selatan. Lahan yang ditempatinya seluas wilayah sebesar 2.505.600 hektare. Dalam pembagian administraif, Taman Nasional Lorent berada dalam wilayah Kabupaten Jayawijaya, Kabupaten Mimika, Kabupaten Asmat, Kabupaten Yahukimo, dan Kabupaten Puncak Jaya. Taman Nasional Lorentz juga terbagi menjadi 16 distrik. Pemerintah Indonesia menetapkan kawasannya sebagai taman nasional pada tahun 1997. UNESCO juga menetapkan Taman Nasional Lorentz sebagai warisan dunia pada tahun 1999. 
+        
+        <details>
+            <summary>...Baca Selengkapnya</summary>
+            
+            <p>
+                Lorentz merupakan taman nasional terbesar di Asia Tenggara. Taman ini masih belum dipetakan, dijelajahi dan banyak terdapat tanaman asli, hewan dan budaya.
+                Wilayahnya juga terdapat persediaan mineral, dan operasi pertambangan berskala besar juga aktif di sekitar taman nasional ini. Ada juga Proyek Konservasi Taman Nasional Lorentz yang terdiri dari sebuah inisiatif masyarakat untuk konservasi komunal dan ekologi warisan yang berada di sekitar Taman Nasional Loretz ini.
+            </p>
+        </details>
+        </p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Halaman 5: Konservasi -->
+        <section id="conservation" class="page-content">
+            <h1>Misi Kita: Menjaga Warisan Alam</h1>
+            <p class="subtitle">
+                Keanekaragaman hayati yang tak ternilai ini menghadapi ancaman serius. Konservasi adalah tanggung jawab kita bersama.
+            </p>
+
+            <div class="hero-image">
+                <img src="alam.jpg" 
+                     alt="Konservasi Alam" 
+                     onerror="this.src='https://placehold.co/1200x400/96C291/FFFFFF?text=Gagal+Memuat+Gambar'">
+            </div>
+            
+            <h2>Apa yang Bisa Anda Lakukan?</h2>
+            <div class="conservation-grid">
+                <div>
+                    <h3>Ekowisata Bertanggung Jawab</h3>
+                    <p>Saat berkunjung, pilihlah operator tur yang menghormati satwa liar dan lingkungan.</p>
+                </div>
+                <div>
+                    <h3>Dukung Produk Lokal & Lestari</h3>
+                    <p>Hindari membeli suvenir yang terbuat dari bagian tubuh hewan atau tumbuhan langka.</p>
+                </div>
+                <div>
+                    <h3>Kurangi Jejak Karbon Anda</h3>
+                    <p>Perubahan iklim berdampak langsung pada habitat. Hemat energi dan kurangi limbah.</p>
+                </div>
+                <div>
+                    <h3>Menjadi Suara Mereka</h3>
+                    <p>Edukasi diri Anda dan orang lain tentang pentingnya konservasi.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="main-footer">
+        <div class="container">
+            <p>Keanekaragaman Hayati Flora dan Fauna</p>
+            <p> Copyright &copy; 2025 Ryan180.<br>
+                All right reserved</p>
+        </div>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript eksternal -->
+    <script src="statis.js" defer></script>
+
+</body>
+</html>
+
